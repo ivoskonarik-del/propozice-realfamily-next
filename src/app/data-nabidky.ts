@@ -30,6 +30,27 @@ export type Nabidka = {
 
 export const NABIDKY: Nabidka[] = [
   {
+    kod: "3120914508",
+    nazev: "Pronájem bytu 2+kk 62 m²",
+    adresa: "Aloise Rašína, Olomouc - Řepčín",
+    mesto: "Olomouc – Řepčín",
+    cena: "16 000 Kč/měsíc",
+    druh: "Byt",
+    operace: "pronájem",
+    plocha: "62 m²",
+    energie: "Velmi úsporná",
+    popis: "Nabízíme k pronájmu byt 2+kk v novostavbě v Olomouci v blízkosti Globusu, ul. Aloise Rašína. Byt o užitné ploše 62 m² se nachází v 7. patře cihlového domu s výtahem v žádané lokalitě a nabízí komfortní zázemí pro jednotlivce nebo pár.\nSoučástí bytu je terasa o výměře 7 m² s krásným výhledem do okolí, dále zděná zamykatelná komora (umístěná ve 4.NP domu) o ploše 3 m². Byt se pronajímá zařízený (viz foto), je ve velmi dobrém stavu, vymalovaný bílou barvou a čistě uklizený. Je v osobním vlastnictví a jeho energetická třída je B.\nMěsíční nájemné činí 16 000 Kč, k němu se hradí zálohy na bydlení ve výši 2 500 Kč a spotřeba elektřiny. Vratná kauce je stanovena na\n32 000 Kč a lze ji složit ve dvou splátkách. Provize činí 16 000 Kč. Nastěhování je možné od 1. 2. 2027. Pouze nekuřáci, zájemci bez zvířat a dluhů.\nPokud Vás byt zaujal, neváhejte nám napsat nebo zavolat a rádi se s vámi domluvíme na osobní prohlídce.",
+    fotekCelkem: 13,
+    zdroj: "https://www.sreality.cz/detail/pronajem/byt/2+kk/olomouc-repcin-aloise-rasina/3120914508",
+    fotky: [
+      { src: "/propozice-realfamily-next/images/nabidky/3120914508-01.jpg", sirka: 1200, vyska: 675 },
+      { src: "/propozice-realfamily-next/images/nabidky/3120914508-02.jpg", sirka: 1200, vyska: 675 },
+      { src: "/propozice-realfamily-next/images/nabidky/3120914508-03.jpg", sirka: 1200, vyska: 675 },
+      { src: "/propozice-realfamily-next/images/nabidky/3120914508-04.jpg", sirka: 1200, vyska: 675 },
+      { src: "/propozice-realfamily-next/images/nabidky/3120914508-05.jpg", sirka: 1200, vyska: 674 },
+    ],
+  },
+  {
     kod: "816238668",
     nazev: "Prodej rodinného domu 134 m², pozemek 305 m²",
     adresa: "Na kopci, Velký Týnec",
